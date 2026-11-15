@@ -1,3 +1,5 @@
 - [x] Återgå till presentationens tidigare personliga ton och innehåll, i något kortare form.
 - [x] Gör tjänstesidornas fullständiga beskrivningar och uppdragsgivarens nytta läsbara för Google utan JavaScript.
 - [x] Kontrollera samtliga åtta tjänstesidor och deras interna länkar.
+- [ ] Lägg till två korta fördjupningar och två nya frågor på varje tjänstesida.
+- [ ] Kontrollera att artiklar och svar syns och finns i statiskt HTML för alla åtta tjänster.
