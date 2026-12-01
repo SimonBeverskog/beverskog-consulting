@@ -10,7 +10,7 @@ const ArticlesTeaserSection = () => (
         Guider om naturvärdesinventering, fågelinventering, artskyddsutredning och naturhänsyn i skogen.
       </p>
       <div className="grid gap-6 md:grid-cols-3">
-        {articles.filter((_, i) => i % 2 === 0).slice(0, 6).map((a) => (
+        {articles.slice(0, 6).map((a) => (
           <Link key={a.slug} to={`/artiklar/${a.slug}`} className="group block rounded-lg border border-border bg-card p-6 hover:border-primary transition-colors">
             <h3 className="font-heading text-lg font-semibold text-foreground mb-2">{a.title}</h3>
             <span className="inline-flex items-center gap-1 text-sm font-medium text-primary">Läs artikeln <ArrowRight className="w-4 h-4" /></span>
