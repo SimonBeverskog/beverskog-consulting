@@ -10,6 +10,7 @@ import ClientsSection from "@/components/ClientsSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import PageMeta from "@/components/PageMeta";
+import ArticlesTeaserSection from "@/components/ArticlesTeaserSection";
 import FaqSection from "@/components/FaqSection";
 import ProcessSection from "@/components/ProcessSection";
 import ProjectAdvisorSection from "@/components/ProjectAdvisorSection";
@@ -33,6 +34,7 @@ const Index = () => {
         <ProjectsSection />
         <ProcessSection />
         <WhyChooseSection />
+        <ArticlesTeaserSection />
         <FaqSection />
         <ProjectAdvisorSection />
         <ContactSection />

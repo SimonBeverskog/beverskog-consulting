@@ -6,6 +6,7 @@ import { services } from "./src/data/services";
 import { projects } from "./src/data/projects";
 import { homeFaqs } from "./src/data/homeFaqs";
 import { processSteps } from "./src/data/process";
+import { articles } from "./src/data/articles";
 
 const SITE = "https://beverskog.com";
 
@@ -91,6 +92,23 @@ const pages = (): RoutePage[] => [
       itemListElement: services.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.title, url: `${SITE}/tjanster/${s.slug}` })),
     },
   },
+  ...articles.map((a) => ({
+    route: `/artiklar/${a.slug}`,
+    title: `${a.title} | Beverskog Consulting AB`,
+    description: a.description,
+    heading: a.title,
+    body: a.paragraphs[0],
+    extraHtml: a.paragraphs.slice(1).map((p) => `<p>${esc(p)}</p>`).join("") + `<p><a href="/tjanster/${a.serviceSlug}">Läs mer om tjänsten</a></p><p><a href="/artiklar">Alla artiklar</a></p>`,
+    jsonLd: { "@context": "https://schema.org", "@type": "Article", headline: a.title, inLanguage: "sv-SE", url: `${SITE}/artiklar/${a.slug}`, author: { "@type": "Person", name: "Lynx Beverskog" } },
+  })),
+  {
+    route: "/artiklar",
+    title: "Artiklar om naturvård, artskydd och naturvärdesinventering | Beverskog Consulting AB",
+    description: "Kunskapsartiklar om naturvärdesinventering, fågelinventering, artskyddsutredning, nyckelbiotoper, naturhänsyn, FSC/PEFC och MKB – skrivna av en skogsvetare.",
+    heading: "Artiklar om naturvård och artskydd",
+    body: "Praktiska guider om naturvärdesinventering, fågelinventering, artskyddsutredning, nyckelbiotoper, naturhänsyn och underlag för FSC, PEFC och MKB.",
+    extraHtml: articles.map((a) => `<h2><a href="/artiklar/${a.slug}">${esc(a.title)}</a></h2><p>${esc(a.description)}</p>`).join(""),
+  },
   {
     route: "/karriar",
     title: "Karriär – jobba med naturvård | Beverskog Consulting AB",
@@ -127,7 +145,7 @@ export default function prerenderMeta(): Plugin {
         `<p>Du har direktkontakt med mig genom hela uppdraget – med tydlig kommunikation och korta beslutsvägar.</p>` +
         `<h2>Tjänster</h2><ul>${services
           .map((s) => `<li><a href="/tjanster/${s.slug}">${esc(s.title)}</a> – ${esc(s.description)}</li>`)
-          .join("")}</ul><p><a href="/tjanster">Se alla tjänster</a></p>` +
+          .join("")}</ul><p><a href="/tjanster">Se alla tjänster</a></p><p><a href="/artiklar">Artiklar om naturvård och artskydd</a></p>` +
         `<h2>Projekt &amp; uppdrag inom naturvärdesinventering, fågelinventering och artskydd</h2>${projects
           .map(
             (p) =>
