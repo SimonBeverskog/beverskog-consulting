@@ -40,10 +40,10 @@ const AboutSection = () => {
             </p>
             <h3 className="font-heading text-xl font-semibold text-foreground mb-3">Specialområden</h3>
             <ul className="list-disc pl-5 space-y-1 text-muted-foreground font-body mb-6">
-              <li><Link to="/tjanster/fagelinventeringar" className="text-primary hover:underline">Fågelinventering</Link> och riktade artinventeringar</li>
+              <li><Link to="/tjanster/fagelinventeringar" className="text-primary hover:underline">Fågelinventering och riktade artinventeringar</Link></li>
               <li><Link to="/tjanster/naturvardesinventering" className="text-primary hover:underline">Naturvärdesinventering, NVI</Link></li>
               <li><Link to="/tjanster/artinventeringar" className="text-primary hover:underline">Artskydd och biologisk mångfald</Link></li>
-              <li>Skoglig naturvård, <Link to="/tjanster/nyckelbiotoper" className="text-primary hover:underline">nyckelbiotoper</Link> och FSC/PEFC</li>
+              <li><Link to="/tjanster/nyckelbiotoper" className="text-primary hover:underline">Skoglig naturvård, nyckelbiotoper och FSC/PEFC</Link></li>
             </ul>
             <p className="text-muted-foreground leading-relaxed mb-4 font-body">
               Jag arbetar med uppdrag i hela Sverige, med underlag och rådgivning anpassade till projektets behov.
