@@ -2,4 +2,7 @@
 - [x] Gör tjänstesidornas fullständiga beskrivningar och uppdragsgivarens nytta läsbara för Google utan JavaScript.
 - [x] Kontrollera samtliga åtta tjänstesidor och deras interna länkar.
 - [x] Lägg till två korta fördjupningar och två nya frågor på varje tjänstesida.
-- [ ] Kontrollera att artiklar och svar syns och finns i statiskt HTML för alla åtta tjänster.- [x] Egna artikelsidor (/artiklar) länkade från startsidan.
+- [x] Kontrollera att artiklar och svar syns och finns i statiskt HTML för alla åtta tjänster.
+- [x] Egna artikelsidor (/artiklar) länkade från startsidan.
+- [x] Skriv nya sökordsanpassade artiklar och länka samtliga från startsidan.
+- [x] Lägg nya artiklar i sitemap och verifiera statiskt innehåll, länkar och tester.

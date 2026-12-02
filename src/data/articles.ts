@@ -16,6 +16,66 @@ const slugify = (s: string) =>
 /** Fristående artiklar riktade mot vanliga sökningar från uppdragsgivare (sökdata: Semrush, Sverige). */
 const keywordArticles: Article[] = [
   {
+    slug: "vad-ar-en-nyckelbiotop",
+    title: "Vad är en nyckelbiotop? Så bedöms skog med höga naturvärden",
+    description: "Vad är en nyckelbiotop och hur bedöms den? Läs om naturvärden, fältinventering och underlag inför avverkning, virkeshandel och certifiering.",
+    serviceSlug: "nyckelbiotoper",
+    paragraphs: [
+      "En nyckelbiotop är ett skogsområde med mycket höga naturvärden som har stor betydelse för skogens växter och djur. I miljön kan det finnas hotade eller sällsynta arter som är beroende av just sådana förhållanden. För markägare och skogsföretag är kunskap om nyckelbiotoper därför viktig inför avverkning, virkeshandel och långsiktig skogsplanering.",
+      "Bedömningen handlar inte om att hitta ett enskilt gammalt träd eller en viss art. Enligt Skogsstyrelsens metodik görs en samlad bedömning av bland annat skogens struktur, historik och fysiska miljö samt förekomsten av naturvårdsarter. Gamla träd, död ved, fuktiga partier och särskilda terrängformer kan vara viktiga delar, men helheten avgör hur området ska klassificeras.",
+      "Inför en planerad åtgärd är det bra att börja med befintliga kartor, tidigare naturvärdesbedömningar och artuppgifter. Därefter kan en fältbedömning behövas för att kontrollera förhållandena och avgränsa området. Resultatet bör redovisas med karta och tydliga motiveringar. Även en miljö som inte uppfyller kriterierna för nyckelbiotop kan ha naturvärden som behöver beaktas i planeringen.",
+      "Skicka beståndskarta, uppgifter om planerad åtgärd och eventuella äldre bedömningar när du ber om hjälp. Ange också om underlaget ska användas i ordinär skogsplanering, en virkesaffär eller arbete med FSC och PEFC. Då kan naturvärdesbedömningen avgränsas efter den fråga du behöver få besvarad.",
+    ],
+  },
+  {
+    slug: "inventering-tretaig-hackspett",
+    title: "Inventering av tretåig hackspett inför avverkning",
+    description: "Så planeras inventering av tretåig hackspett inför avverkning. Läs om livsmiljöer, fältarbete och underlag för artskydd och hänsyn.",
+    serviceSlug: "fagelinventeringar",
+    paragraphs: [
+      "Tretåig hackspett är en fridlyst skogsfågel som kan bli aktuell vid planering av avverkning och andra skogsbruksåtgärder. En riktad inventering ger kunskap om artens förekomst och om vilka delar av skogen som utgör viktiga livsmiljöer. Det är en bättre grund för planering än att enbart utgå från att arten någon gång har observerats i närheten.",
+      "Arbetet kan börja med en genomgång av tidigare observationer, skogsbeskrivningar och kartor. I fält dokumenteras relevanta observationer och miljöförhållanden. Döda och döende barrträd kan vara betydelsefulla eftersom de kan erbjuda föda. Skogsstyrelsen har också vägledning för hur livsmiljövärdet för arten kan bedömas i avverkningsmogen, barrdominerad skog.",
+      "En användbar rapport beskriver metod, besök, observationer och eventuella begränsningar. Kartor kan koppla resultatet till det planerade åtgärdsområdet och visa vilka miljöer som behöver uppmärksammas. Inventeringen är ett kunskapsunderlag, inte ett automatiskt besked om avverkning. Artskydd och nödvändig hänsyn bedöms utifrån både artförekomsten, livsmiljön och den aktuella åtgärdens utformning.",
+      "Hör av dig innan åtgärdsplanen och tidplanen är låsta. Skicka karta, beståndsuppgifter, tidigare fågelobservationer och en beskrivning av vad som planeras. Då kan inventeringens omfattning och lämplig arbetsperiod diskuteras utifrån projektets behov.",
+    ],
+  },
+  {
+    slug: "tjaderinventering-och-spelplatser",
+    title: "Tjäderinventering och spelplatser – underlag inför skogsbruksåtgärder",
+    description: "Tjäderinventering kartlägger tjäder och spelplatser inför skogsbruk. Så planeras fältarbetet och används resultatet för hänsyn.",
+    serviceSlug: "fagelinventeringar",
+    paragraphs: [
+      "En tjäderinventering används för att kartlägga förekomst av tjäder och lokalisera spelplatser som kan behöva beaktas i skogsplaneringen. När en avverkning eller annan åtgärd planeras är det värdefullt att få kunskapen tidigt. Då finns bättre möjligheter att jämföra utformningar och diskutera hänsyn innan arbetet ska börja.",
+      "En riktad tjäderinventering skiljer sig från en bred häckfågelinventering. Upplägget anpassas till artens aktivitet, landskapet och frågeställningen, med besök under lämplig period och förhållanden. Kända spelplatser och tidigare observationer är viktiga utgångspunkter, men äldre uppgifter kan behöva kontrolleras i fält innan de används i en aktuell planeringsprocess.",
+      "Resultatet bör beskriva var observationerna gjorts, hur inventeringen genomförts och vilka osäkerheter som finns. För uppdragsgivaren är det också viktigt att förstå hur spelplatser och omgivande livsmiljöer förhåller sig till den planerade åtgärden. Underlaget kan sedan användas i en artskyddsbedömning och i arbetet med konkreta hänsynsförslag, utan att konsulten förutsätter myndighetens beslut.",
+      "Beskriv området och åtgärden när du beställer, och bifoga karta, äldre inventeringar och kända spelplatser. Ange när resultatet behövs så att fältarbetet kan planeras i god tid och i rätt säsong.",
+    ],
+  },
+  {
+    slug: "miljokonsekvensbeskrivning-naturmiljo",
+    title: "Miljökonsekvensbeskrivning (MKB) – naturmiljöunderlag för ditt projekt",
+    description: "Vad är en miljökonsekvensbeskrivning och vilka naturvärden behöver utredas? Läs om NVI, artskydd och ekologiskt underlag till MKB.",
+    serviceSlug: "mkb-exploateringsunderlag",
+    paragraphs: [
+      "En miljökonsekvensbeskrivning, MKB, används för att identifiera, beskriva och bedöma vilken miljöpåverkan en plan, verksamhet eller åtgärd kan få. Kraven beror på vilken process projektet ingår i, och omfattningen ska vara anpassad till det som ska bedömas. För projekt i skog och naturmiljö är kunskap om arter, livsmiljöer och ekologiska samband ofta en central del.",
+      "Det ekologiska underlaget kan bestå av naturvärdesinventering, fågelinventering, artinventering och artskyddsutredning. En NVI beskriver naturvärdena i ett område men är inte i sig en komplett MKB. På samma sätt är en artlista inte tillräcklig för att förstå konsekvenserna av ett projekt. Uppgifterna behöver kopplas till projektets utformning, arbetsytor och möjliga alternativ.",
+      "Tidiga kartor och projektbeskrivningar gör det lättare att avgränsa vilka utredningar som behövs. Om alternativa sträckningar eller placeringar fortfarande är öppna kan inventeringsresultaten användas i jämförelsen mellan dem. Planera också för att fältinventeringar är beroende av säsong och att projektändringar kan innebära att nya områden behöver undersökas.",
+      "Beverskog Consulting kan ta fram och samordna de ekologiska delarna av underlaget. Skicka aktuell projektkarta, tidplan, tidigare rapporter och eventuella frågor från samråd eller myndigheter. Beskriv vilket beslut materialet ska stödja, så kan uppdraget avgränsas tydligt i samarbete med övriga projektörer och sakkunniga.",
+    ],
+  },
+  {
+    slug: "planera-naturvardsbranning",
+    title: "Planera naturvårdsbränning – från mål till genomförande",
+    description: "Så planeras naturvårdsbränning med tydliga naturvårdsmål, kartor och säkerhet. Läs vad du bör ta fram innan åtgärden genomförs.",
+    serviceSlug: "hansynsforslag",
+    paragraphs: [
+      "Naturvårdsbränning är en kontrollerad skötselåtgärd som används för att bevara eller utveckla naturvärden. Den skiljer sig därför från att bränna för att bli av med material. Innan en bränning planeras behöver målet vara tydligt: vilka miljöer eller ekologiska processer ska gynnas, och hur ska resultatet följas upp?",
+      "Underlaget bör beskriva områdets nuvarande skick, kända naturvärden och tidigare skötsel. En karta kan visa åtgärdsytan, viktiga livsmiljöer och delar som behöver undantas. Utifrån målen kan ett åtgärdsförslag beskriva den ekologiska avgränsningen och vad som bör dokumenteras före och efter bränningen. Rätt upplägg beror alltid på platsens förutsättningar.",
+      "Säkerhet, tillstånd eller anmälan och praktiskt genomförande behöver hanteras tillsammans med berörd kommun, räddningstjänst och ansvariga utförare. Aktuella lokala regler och eventuellt eldningsförbud måste kontrolleras. Väder, bränsle, bevakning och resurser för släckning är avgörande delar av planeringen. Ett ekologiskt åtgärdsunderlag ersätter inte den brandsäkra planen eller ansvariga utförares bedömningar.",
+      "Skicka karta, bilder, skötselhistorik och en beskrivning av vad du vill uppnå när du ber om hjälp med planeringen. Ange också om området ingår i en skötselplan eller om myndigheter och finansiärer ställer särskilda krav. Då kan naturvårdsdelen av underlaget anpassas till projektet och samordnas med de praktiska förberedelserna.",
+    ],
+  },
+  {
     slug: "artskyddsforordningen-skogsbruk-och-exploatering",
     title: "Artskyddsförordningen – vad betyder den för skogsbruk och exploatering?",
     description: "Så påverkar artskyddsförordningen planering av avverkning, byggnation och infrastruktur, och vilket underlag som hjälper dig att hantera artskyddet tidigt.",
