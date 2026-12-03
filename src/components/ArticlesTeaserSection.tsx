@@ -17,8 +17,9 @@ const ArticlesTeaserSection = () => (
           </Link>
         ))}
       </div>
-      <p className="text-center mt-8">
+      <p className="text-center mt-8 flex flex-wrap justify-center gap-4">
         <Link to="/artiklar" className="inline-flex items-center rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground hover:bg-primary/90 transition-colors">Se alla artiklar</Link>
+          <Link to="/naturvard-artskydd-inventeringar" className="inline-flex items-center rounded-md border border-border px-6 py-3 font-medium text-foreground hover:border-primary transition-colors">Naturvård, artskydd och inventeringar</Link>
       </p>
     </div>
   </section>

@@ -7,6 +7,7 @@ import { projects } from "./src/data/projects";
 import { homeFaqs } from "./src/data/homeFaqs";
 import { processSteps } from "./src/data/process";
 import { articles } from "./src/data/articles";
+import { naturvardPage } from "./src/data/naturvardPage";
 
 const SITE = "https://beverskog.com";
 
@@ -110,6 +111,17 @@ const pages = (): RoutePage[] => [
     extraHtml: articles.map((a) => `<h2><a href="/artiklar/${a.slug}">${esc(a.title)}</a></h2><p>${esc(a.description)}</p>`).join(""),
   },
   {
+    route: naturvardPage.route,
+    title: naturvardPage.title,
+    description: naturvardPage.description,
+    heading: naturvardPage.heading,
+    body: naturvardPage.intro,
+    extraHtml:
+      naturvardPage.sections.map((s) => `<h2><a href="/tjanster/${s.slug}">${esc(s.h)}</a></h2><p>${esc(s.p)}</p>`).join("") +
+      `<h2>Därför anlitar uppdragsgivare Beverskog Consulting</h2><ul>${naturvardPage.why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` +
+      `<h2>Läs mer om naturvård och artskydd</h2><ul>${articles.slice(0, 8).map((a) => `<li><a href="/artiklar/${a.slug}">${esc(a.title)}</a></li>`).join("")}</ul>`,
+  },
+  {
     route: "/karriar",
     title: "Karriär – jobba med naturvård | Beverskog Consulting AB",
     description:
@@ -145,7 +157,7 @@ export default function prerenderMeta(): Plugin {
         `<p>Du har direktkontakt med mig genom hela uppdraget – med tydlig kommunikation och korta beslutsvägar.</p>` +
         `<h2>Tjänster</h2><ul>${services
           .map((s) => `<li><a href="/tjanster/${s.slug}">${esc(s.title)}</a> – ${esc(s.description)}</li>`)
-          .join("")}</ul><p><a href="/tjanster">Se alla tjänster</a></p><p><a href="/artiklar">Artiklar om naturvård och artskydd</a></p>` +
+          .join("")}</ul><p><a href="/tjanster">Se alla tjänster</a></p><p><a href="/artiklar">Artiklar om naturvård och artskydd</a></p><p><a href="/naturvard-artskydd-inventeringar">Naturvård, artskydd och inventeringar</a></p>` +
         `<h2>Projekt &amp; uppdrag inom naturvärdesinventering, fågelinventering och artskydd</h2>${projects
           .map(
             (p) =>

@@ -10,6 +10,7 @@ import ServicesPage from './pages/ServicesPage';
 import CareerPage from './pages/CareerPage';
 import ArticlesPage from './pages/ArticlesPage';
 import ArticlePage from './pages/ArticlePage';
+import NaturvardPage from './pages/NaturvardPage';
 import NotFound from './pages/NotFound';
 import CanonicalUrl from './components/CanonicalUrl';
 
@@ -30,6 +31,7 @@ const App = () => (
           <Route path='/karriar' element={<CareerPage />} />
           <Route path='/artiklar' element={<ArticlesPage />} />
           <Route path='/artiklar/:slug' element={<ArticlePage />} />
+          <Route path='/naturvard-artskydd-inventeringar' element={<NaturvardPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path='*' element={<NotFound />} />
         </Routes>
