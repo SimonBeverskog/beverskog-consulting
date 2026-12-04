@@ -1,4 +1,4 @@
-import { Linkedin } from "lucide-react";
+import { Linkedin, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import { services } from "@/data/services";
 
@@ -44,7 +44,7 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/company/146599349/"
+                  href="https://www.linkedin.com/company/beverskog-consulting-ab/"
                   target="_blank"
                   rel="noopener noreferrer me"
                   className="inline-flex items-center gap-2 hover:text-primary-foreground transition-colors duration-200"
@@ -52,6 +52,17 @@ const Footer = () => {
                 >
                   <Linkedin size={16} />
                   LinkedIn
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://maps.google.com/maps?cid=18332369266630285630"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-primary-foreground transition-colors duration-200"
+                >
+                  <MapPin size={16} />
+                  Google Maps
                 </a>
               </li>
             </ul>

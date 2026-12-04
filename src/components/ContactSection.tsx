@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, Phone, MapPin, Loader2 } from "lucide-react";
+import { Mail, Phone, MapPin, Loader2, Linkedin } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 
@@ -154,6 +154,32 @@ const ContactSection = () => {
                   <br />
                   Tillgänglig för uppdrag i hela landet
                 </p>
+                <a
+                  href="https://maps.google.com/maps?cid=18332369266630285630"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+                >
+                  <MapPin className="w-4 h-4" />
+                  Hitta oss på Google Maps
+                </a>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4">
+              <div className="w-10 h-10 rounded-md bg-primary/10 flex items-center justify-center shrink-0">
+                <Linkedin className="w-5 h-5 text-primary" />
+              </div>
+              <div>
+                <h4 className="font-heading font-semibold text-foreground mb-1">LinkedIn</h4>
+                <a
+                  href="https://www.linkedin.com/company/beverskog-consulting-ab/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground text-sm font-body hover:text-primary transition-colors"
+                >
+                  Beverskog Consulting AB på LinkedIn
+                </a>
               </div>
             </div>
           </div>
