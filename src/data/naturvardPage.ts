@@ -1,9 +1,9 @@
 /** SEO-sida om naturvård, artskydd och inventeringar — ren data, delas med prerender-pluginet. */
 export const naturvardPage = {
   route: "/naturvard-artskydd-inventeringar",
-  title: "Naturvård, artskydd och inventeringar – naturvårdskonsult | Beverskog Consulting AB",
+  title: "Naturvård, artskydd & inventeringar | Beverskog Consulting",
   description:
-    "Naturvårdskonsult för naturvärdesinventering, fågelinventering, artinventering, artskyddsutredning, nyckelbiotoper och MKB-underlag. Uppdrag i hela Sverige.",
+    "Naturvårdskonsult för naturvärdesinventering (NVI), fågelinventering, artinventering och artskyddsutredning. Underlag för skogsbruk och MKB i hela Sverige.",
   heading: "Naturvård, artskydd och inventeringar",
   intro:
     "Beverskog Consulting AB är en naturvårdskonsult som tar fram säkra beslutsunderlag inom naturvård och artskydd. Jag utför naturvärdesinventeringar, fågelinventeringar, artinventeringar och artskyddsutredningar för skogsbolag, markägare, exploatörer, kommuner och myndigheter – med uppdrag i hela Sverige.",
