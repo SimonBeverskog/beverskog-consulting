@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { articles } from "@/data/articles";
+import { articles, naturvardArticles, naturvardArticleSlugs } from "@/data/articles";
 import { services } from "@/data/services";
 
 const newArticleSlugs = [
@@ -12,6 +12,16 @@ const newArticleSlugs = [
 ];
 
 describe("sökordsartiklar", () => {
+  it("tar med de tre kompletterande artiklarna i naturvårdssidans gemensamma urval", () => {
+    const selectedSlugs = naturvardArticles.map((article) => article.slug);
+    expect(selectedSlugs).toEqual(naturvardArticleSlugs);
+    expect(selectedSlugs).toEqual(expect.arrayContaining([
+      "naturvardesinventering-forstudie-eller-faltinventering",
+      "offert-naturvardesinventering-artinventering",
+      "artskyddsutredning-rapport-beslutsunderlag",
+    ]));
+  });
+
   it("visar alla fem nya artiklar i startsidans artikelurval", () => {
     const homeArticleSlugs = articles.slice(0, 6).map((article) => article.slug);
     expect(homeArticleSlugs).toEqual(expect.arrayContaining(newArticleSlugs));

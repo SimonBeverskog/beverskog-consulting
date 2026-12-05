@@ -135,6 +135,42 @@ const keywordArticles: Article[] = [
       "Fråga gärna efter exempel på tidigare uppdrag och hur resultatet redovisas, till exempel med kartor och konkreta rekommendationer.",
     ],
   },
+  {
+    slug: "naturvardesinventering-forstudie-eller-faltinventering",
+    title: "Naturvärdesinventering – räcker en förstudie eller behövs fältinventering?",
+    description: "Skillnaden mellan förstudie och fältinventering vid NVI. Så väljer du underlag för naturvård, markplanering och exploatering.",
+    serviceSlug: "naturvardesinventering",
+    paragraphs: [
+      "En förstudie sammanställer befintlig information om ett områdes naturvärden. Det kan vara tidigare inventeringar, kartor, flygbilder och artuppgifter. En fältinventering undersöker förhållandena på plats. Delarna kompletterar varandra: förstudien hjälper till att identifiera frågor och möjliga värdefulla miljöer, medan fältarbetet ger ett aktuellt underlag om det område som berörs.",
+      "Räcker det att undersöka kartor? Det beror på vad underlaget ska användas till. I en tidig jämförelse mellan alternativa platser eller sträckningar kan en förstudie vara ett användbart första steg. Den har samtidigt begränsningar. Om en miljö saknar tidigare uppgifter betyder det inte att den saknar naturvärden. Kartmaterial kan inte heller ensamt beskriva alla arter och strukturer som behöver bedömas på plats.",
+      "Inför en naturvärdesinventering, NVI, behöver beställaren och konsulten därför komma överens om syfte, områdesgräns och omfattning. Om underlaget ska användas i en detaljplan eller tillståndsprocess bör eventuella krav från kommunen eller annan berörd myndighet tas med. En NVI ersätter inte automatiskt riktade artinventeringar eller en artskyddsutredning. Sådana kompletteringar behöver bedömas utifrån projektets påverkan och vilka kunskapsluckor som finns.",
+      "Skicka en karta, planerad markanvändning, tidigare rapporter och önskad leveranstid när du kontaktar Beverskog Consulting. Berätta om du befinner dig i en tidig planeringsfas eller behöver ett underlag inför ett bestämt beslut. Då kan vi diskutera vad befintliga uppgifter kan besvara, vad som behöver kontrolleras i fält och hur arbetet kan anpassas till projektets tidplan.",
+    ],
+  },
+  {
+    slug: "offert-naturvardesinventering-artinventering",
+    title: "Offert på naturvärdesinventering och artinventering – vad behöver du skicka?",
+    description: "Förbered en offertförfrågan på NVI, fågelinventering eller artinventering. Läs vilka kartor, projektuppgifter och leveranskrav som behövs.",
+    serviceSlug: "naturvardesinventering",
+    paragraphs: [
+      "När du begär offert på en naturvärdesinventering eller artinventering är en tydlig projektbeskrivning viktigare än att själv välja alla metoder. Beskriv vilken åtgärd som planeras och vilket beslut inventeringen ska stödja. Det kan exempelvis gälla skogsbruk, en detaljplan eller en kraftledning. Då kan konsulten avgränsa arbetet efter den fråga som faktiskt behöver besvaras.",
+      "Vilka uppgifter behövs? Börja med en karta som visar områdesgränsen, platsens läge och ungefärlig areal. Bifoga befintliga naturvärdesbedömningar, artobservationer och tidigare rapporter om du har dem. Beskriv också arbetsytor och alternativa sträckningar som kan bli aktuella. Om myndigheter eller andra projektörer har efterfrågat ett särskilt underlag är deras frågeställningar värdefulla att ta med.",
+      "Vad påverkar omfattningen och priset? Områdets storlek och miljöer, inventeringens syfte, behovet av riktade artinventeringar och önskad redovisning påverkar arbetsinsatsen. En bred NVI och en riktad fågelinventering besvarar inte samma frågor och kan kräva olika fältbesök. Ange därför när resultatet behövs, utan att förutsätta att alla inventeringar kan utföras under samma period. Ett pris behöver grundas på det aktuella uppdraget, inte enbart på antalet hektar.",
+      "Kom överens om vad leveransen ska innehålla: rapport, kartor, geografiska data och eventuella hänsynsförslag. Ange vilka delar som redan finns och vilka som ska beställas. Beverskog Consulting hjälper dig att avgränsa behovet av naturvärdesinventering, fågelinventering och artskyddsunderlag. Skicka det material du har och beskriv vad som fortfarande är oklart, så kan förfrågan bli tydlig utan att du först behöver ta fram en fullständig inventeringsplan.",
+    ],
+  },
+  {
+    slug: "artskyddsutredning-rapport-beslutsunderlag",
+    title: "Artskyddsutredning – vad bör rapporten ge svar på?",
+    description: "Så används en artskyddsutredning som beslutsunderlag. Läs om artuppgifter, påverkan, hänsyn och begränsningar inför skogsbruk och exploatering.",
+    serviceSlug: "artinventeringar",
+    paragraphs: [
+      "En artskyddsutredning behöver koppla kunskapen om skyddade arter till den åtgärd som planeras. För en uppdragsgivare är den centrala frågan inte bara vilka arter som har observerats, utan hur projektet kan påverka dem och vilka anpassningar som behöver övervägas. En användbar rapport gör den kopplingen tydlig och skiljer mellan dokumenterade uppgifter, bedömningar och sådant som fortfarande behöver undersökas.",
+      "Vilket underlag bör beskrivas? Rapporten bör redovisa var artuppgifterna kommer från, hur aktuella de är och hur eventuella fältinventeringar har genomförts. Områdesgränser, besök och metodbegränsningar behöver framgå så att resultatet kan förstås i sitt sammanhang. En inventering där en art inte observerats är inte automatiskt ett bevis för att arten saknas. Underlagets tillräcklighet behöver bedömas utifrån den aktuella frågeställningen.",
+      "Hur används resultatet i planeringen? Artförekomster och berörda livsmiljöer behöver relateras till exempelvis avverkningsytor, byggytor eller en ledningssträckning. Möjliga hänsyn kan handla om att ändra utformning, bevara viktiga miljöer eller anpassa tidpunkten för arbeten. Förslagen behöver vara tydligt kopplade till platsens förutsättningar. Om projektet ändras kan bedömningen behöva uppdateras, även om det redan finns en rapport.",
+      "Garanterar rapporten att åtgärden kan genomföras? Nej. En artskyddsutredning är ett beslutsunderlag och ersätter inte myndighetens prövning av eventuella dispenser eller tillstånd. Inför en förfrågan till Beverskog Consulting kan du skicka aktuell projektkarta, tidigare artinventeringar, tidplan och frågor från berörda myndigheter. Då kan vi diskutera vad rapporten behöver besvara och om ytterligare inventering eller konkreta hänsynsförslag behövs.",
+    ],
+  },
 ];
 
 const guideArticles: Article[] = Object.entries(serviceGuides).flatMap(([serviceSlug, g]) =>
@@ -148,3 +184,16 @@ const guideArticles: Article[] = Object.entries(serviceGuides).flatMap(([service
 );
 
 export const articles: Article[] = [...keywordArticles, ...guideArticles];
+
+/** Gemensamt artikelurval för den synliga naturvårdssidan och dess statiska HTML. */
+export const naturvardArticleSlugs = [
+  "naturvardesinventering-forstudie-eller-faltinventering",
+  "offert-naturvardesinventering-artinventering",
+  "artskyddsutredning-rapport-beslutsunderlag",
+  ...keywordArticles.slice(0, 8).map((article) => article.slug),
+];
+
+export const naturvardArticles = naturvardArticleSlugs.flatMap((slug) => {
+  const article = articles.find((item) => item.slug === slug);
+  return article ? [article] : [];
+});

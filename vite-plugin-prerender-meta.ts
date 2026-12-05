@@ -6,7 +6,7 @@ import { services } from "./src/data/services";
 import { projects } from "./src/data/projects";
 import { homeFaqs } from "./src/data/homeFaqs";
 import { processSteps } from "./src/data/process";
-import { articles } from "./src/data/articles";
+import { articles, naturvardArticles } from "./src/data/articles";
 import { naturvardPage } from "./src/data/naturvardPage";
 
 const SITE = "https://beverskog.com";
@@ -119,7 +119,7 @@ const pages = (): RoutePage[] => [
     extraHtml:
       naturvardPage.sections.map((s) => `<h2><a href="/tjanster/${s.slug}">${esc(s.h)}</a></h2><p>${esc(s.p)}</p>`).join("") +
       `<h2>Därför anlitar uppdragsgivare Beverskog Consulting</h2><ul>${naturvardPage.why.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` +
-      `<h2>Läs mer om naturvård och artskydd</h2><ul>${articles.slice(0, 8).map((a) => `<li><a href="/artiklar/${a.slug}">${esc(a.title)}</a></li>`).join("")}</ul>`,
+      `<h2>Läs mer om naturvård och artskydd</h2><ul>${naturvardArticles.map((a) => `<li><a href="/artiklar/${a.slug}">${esc(a.title)}</a></li>`).join("")}</ul>`,
   },
   {
     route: "/karriar",

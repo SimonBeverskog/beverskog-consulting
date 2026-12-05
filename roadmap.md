@@ -6,3 +6,5 @@
 - [x] Egna artikelsidor (/artiklar) länkade från startsidan.
 - [x] Skriv nya sökordsanpassade artiklar och länka samtliga från startsidan.
 - [x] Lägg nya artiklar i sitemap och verifiera statiskt innehåll, länkar och tester.
+- [x] Skriv tre kompletterande artiklar och länka dem från naturvårdssidan, även i statiskt HTML.
+- [x] Kontrollera nya artikelsidor, tjänstelänkar och sitemap.

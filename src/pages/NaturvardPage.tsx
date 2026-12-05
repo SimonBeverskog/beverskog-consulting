@@ -4,7 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageMeta from "@/components/PageMeta";
 import { naturvardPage as d } from "@/data/naturvardPage";
-import { articles } from "@/data/articles";
+import { naturvardArticles } from "@/data/articles";
 
 const NaturvardPage = () => (
   <div className="min-h-screen bg-background">
@@ -36,7 +36,7 @@ const NaturvardPage = () => (
         </ul>
         <h2 className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-4">Läs mer om naturvård och artskydd</h2>
         <ul className="space-y-2 mb-14">
-          {articles.slice(0, 8).map((a) => (
+          {naturvardArticles.map((a) => (
             <li key={a.slug}><Link to={`/artiklar/${a.slug}`} className="text-primary hover:underline">{a.title}</Link></li>
           ))}
         </ul>
