@@ -1,4 +1,6 @@
 export interface ServiceExtra {
+  /** Gemensam huvudrubrik för den synliga och förrenderade tjänstesidan */
+  heading: string;
   metaTitle: string;
   metaDescription: string;
   /** Kort, säljande ingress högst upp på tjänstesidan */
@@ -12,11 +14,12 @@ export interface ServiceExtra {
 
 export const serviceExtras: Record<string, ServiceExtra> = {
   naturvardesinventering: {
-    metaTitle: 'Naturvärdesinventering (NVI) | Naturvårdskonsult i hela Sverige',
+    heading: 'Naturvärdesinventering (NVI) för skogsbruk och exploatering',
+    metaTitle: 'Naturvärdesinventering (NVI) | Beverskog Consulting',
     metaDescription:
-      'Naturvärdesinventering (NVI) enligt SIS-standard av erfaren naturvårdskonsult. Säkra beslutsunderlag för skogsbruk, exploatering, FSC och PEFC. Begär offert.',
+      'Naturvärdesinventering (NVI) för skogsbruk, detaljplan och exploatering. Beverskog Consulting kartlägger naturvärden och ger underlag för naturhänsyn. Begär offert.',
     intro:
-      'Naturvärdesinventering (NVI) som ger dig ett säkert beslutsunderlag inför avverkning, exploatering och planering – utförd av skogsvetare med spetskompetens inom artskydd och biologisk mångfald.',
+      'Behöver du en naturvärdesinventering inför exploatering, detaljplan eller en skogsbruksåtgärd? Beverskog Consulting kartlägger naturvärden och livsmiljöer som är viktiga för biologisk mångfald. En NVI ger en överblick över områdets naturvärden och stöd för att planera naturhänsyn. Inventeringens omfattning anpassas efter projektets syfte. Riktade fågel- eller artinventeringar kan behövas som komplement när särskilda artskyddsfrågor ska utredas. Skicka en områdeskarta och beskriv planerade åtgärder så diskuterar vi lämpligt upplägg.',
     benefits: [
       'Minskade risker – naturvärden och skyddade arter identifieras innan åtgärder planeras',
       'Säkrare beslutsunderlag för avverkningsanmälan, samråd och miljöprövning',
@@ -44,11 +47,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['nyckelbiotoper', 'artinventeringar', 'mkb-exploateringsunderlag'],
   },
   fagelinventeringar: {
-    metaTitle: 'Fågelinventering & häckfågeltaxering | Specialist på fåglar och artskydd',
+    heading: 'Fågelinventering och riktade inventeringar av häckfåglar',
+    metaTitle: 'Fågelinventering & häckfåglar | Beverskog Consulting',
     metaDescription:
-      'Fågelinventering av häckfåglar, rovfåglar och rödlistade arter. Specialist inom artskydd levererar underlag för skogsbruk, MKB, FSC och PEFC. Begär offert.',
+      'Fågelinventering av häckfåglar, hackspettar och tjäder. Underlag för artskydd, skogsbruk och exploatering från Beverskog Consulting. Diskutera ditt projekt.',
     intro:
-      'Fågelinventering utförd av specialist inom fåglar och artskydd – med underlag som håller vid samråd, avverkningsplanering, miljöprövning och certifieringsrevision.',
+      'Fågelinventering ger kunskap om vilka fåglar som förekommer i ett område och hur de använder sina livsmiljöer. Beverskog Consulting utför häckfågelinventering och riktade inventeringar av exempelvis hackspettar, tjäder och rovfåglar. Underlaget kan användas vid artskyddsutredning, avverkningsplanering och miljökonsekvensbeskrivning (MKB). Metod, antal besök och tidpunkt behöver anpassas till de arter och frågor som berörs. Beskriv projektets läge, planerade åtgärder och tidplan tidigt så kan inventeringen planeras under en relevant säsong.',
     benefits: [
       'Minskade risker för stopp i projekt på grund av häckande skyddade fåglar',
       'Säkrare beslutsunderlag inför avverkning, exploatering och infrastrukturprojekt',
@@ -76,11 +80,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['artinventeringar', 'naturvardesinventering', 'hansynsforslag'],
   },
   artinventeringar: {
-    metaTitle: 'Artskyddsutredning & artinventering | Naturvårdskonsult',
+    heading: 'Artinventering och artskyddsutredning inför skogsbruk och exploatering',
+    metaTitle: 'Artskyddsutredning & artinventering | Beverskog Consulting',
     metaDescription:
-      'Artskyddsutredning och artinventering av rödlistade och skyddade arter. Underlag för dispens, samråd och skoglig planering med hög artkunskap. Begär offert.',
+      'Artinventering och artskyddsutredning inför skogsbruk och exploatering. Beverskog Consulting ger underlag om skyddade arter, livsmiljöer och naturhänsyn.',
     intro:
-      'Artskyddsutredning och artinventering som klargör vilka skyddade arter som berörs – och vad det innebär juridiskt och praktiskt för ditt projekt.',
+      'Artinventering och artskyddsutredning besvarar olika frågor i ett naturvårdsprojekt. Artinventeringen kartlägger utvalda arter och deras livsmiljöer, medan artskyddsutredningen bedömer hur planerade åtgärder kan påverka skyddade arter. Beverskog Consulting hjälper dig att ta fram underlag för skogsbruk, exploatering och samråd. Rödlistning är inte samma sak som juridiskt artskydd; bedömningen behöver utgå från berörda arter och tillämpliga bestämmelser. Befintliga rapporter, en områdeskarta och en beskrivning av åtgärden hjälper oss att avgränsa uppdraget.',
     benefits: [
       'Minskade risker för överträdelser av artskyddsförordningen',
       'Säkrare beslutsunderlag vid dispensansökan och samråd med länsstyrelsen',
@@ -108,11 +113,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['fagelinventeringar', 'naturvardesinventering', 'mkb-exploateringsunderlag'],
   },
   nyckelbiotoper: {
-    metaTitle: 'Nyckelbiotoper & naturvärdesbedömning | Skoglig rådgivning',
+    heading: 'Nyckelbiotoper och bedömning av naturvärden i skog',
+    metaTitle: 'Nyckelbiotoper & naturvärden | Beverskog Consulting',
     metaDescription:
-      'Oberoende bedömning av nyckelbiotoper och naturvärden i skog. Trygga underlag för virkeshandel, certifiering enligt FSC och PEFC samt myndighetskontakter.',
+      'Bedömning av nyckelbiotoper och naturvärden i skog. Beverskog Consulting ger stöd för skoglig planering, naturhänsyn och frågor om FSC och PEFC. Begär offert.',
     intro:
-      'Oberoende bedömning av nyckelbiotoper och naturvärden – ett tydligt besked som du kan luta dig mot i virkeshandel, certifiering och planering.',
+      'En bedömning av nyckelbiotoper och naturvärden hjälper dig att förstå vilka skogsmiljöer som behöver särskild hänsyn. Beverskog Consulting bedömer skogliga naturvärden utifrån bland annat gamla träd, död ved, signalarter och områdets ekologiska förutsättningar. Underlaget kan användas i skoglig planering och frågor om virkeshandel och certifiering enligt FSC och PEFC. Bedömningen ersätter inte myndighetsbeslut. Skicka gärna en beståndskarta och tidigare inventeringsunderlag så diskuterar vi vilken fältbedömning som behövs.',
     benefits: [
       'Minskade risker för stoppade avverkningar och avbruten virkesaffär',
       'Säkrare beslutsunderlag inför skogliga åtgärder och fastighetsaffärer',
@@ -140,11 +146,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['naturvardesinventering', 'hansynsforslag', 'strategisk-radgivning'],
   },
   hansynsforslag: {
-    metaTitle: 'Hänsyns- & åtgärdsförslag i skogsbruk | Naturvårdskonsult',
+    heading: 'Naturhänsyn och åtgärdsförslag för hållbart skogsbruk',
+    metaTitle: 'Naturhänsyn & åtgärdsförslag | Beverskog Consulting',
     metaDescription:
-      'Praktiska hänsyns- och åtgärdsförslag inför avverkning och gallring. Balans mellan produktion, biologisk mångfald och kraven i FSC och PEFC. Begär offert.',
+      'Naturhänsyn och åtgärdsförslag inför avverkning och gallring. Beverskog Consulting ger råd om naturvårdande skötsel, artskydd och biologisk mångfald i skog.',
     intro:
-      'Hänsyns- och åtgärdsförslag som är praktiskt genomförbara i fält – och som samtidigt säkrar naturvärden, artskydd och certifieringskrav.',
+      'Hur kan en skogsbruksåtgärd anpassas till områdets naturvärden? Beverskog Consulting tar fram praktiska hänsyns- och åtgärdsförslag inför avverkning, gallring och annan skoglig planering. Naturhänsyn kan omfatta kantzoner, gamla träd, död ved och hänsyn till fåglars livsmiljöer. Naturvårdande skötsel kan också bidra till att utveckla biologisk mångfald. Förslagen utgår från områdets förutsättningar och kan kombineras med naturvärdesinventering eller artinventering. Beskriv dina mål och planerade åtgärder så hittar vi ett lämpligt underlag.',
     benefits: [
       'Minskade risker för överträdelser vid avverkning, gallring och markberedning',
       'Säkrare beslutsunderlag för planerare, entreprenörer och markägare',
@@ -172,11 +179,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['naturvardesinventering', 'nyckelbiotoper', 'fagelinventeringar'],
   },
   'strategisk-radgivning': {
-    metaTitle: 'Skoglig rådgivning & strategiskt naturvårdsarbete | Beverskog Consulting',
+    heading: 'Skoglig rådgivning inom naturvård och artskydd',
+    metaTitle: 'Skoglig rådgivning & naturvård | Beverskog Consulting',
     metaDescription:
-      'Strategisk skoglig rådgivning inom naturvård, artskydd och biologisk mångfald. Stöd vid policyarbete, certifiering enligt FSC och PEFC samt riskhantering.',
+      'Skoglig rådgivning inom naturvård, artskydd och biologisk mångfald. Beverskog Consulting ger stöd i naturhänsyn, planering och frågor om FSC och PEFC.',
     intro:
-      'Skoglig rådgivning och strategiskt naturvårdsarbete för bolag, markägare och organisationer som vill ligga steget före i artskydds- och hållbarhetsfrågor.',
+      'Skoglig rådgivning ger stöd när naturvård, artskydd och verksamhetens mål behöver vägas samman. Beverskog Consulting hjälper markägare, företag och organisationer att utveckla arbetssätt för naturhänsyn, biologisk mångfald och strategisk naturvårdsplanering. Uppdraget kan omfatta genomgång av befintliga underlag, prioritering av inventeringsbehov eller stöd i certifieringsfrågor inom FSC och PEFC. Rådgivningen anpassas till verksamhetens förutsättningar och kan ges som ett avgränsat uppdrag eller löpande stöd. Beskriv vilken fråga ni behöver komma vidare med.',
     benefits: [
       'Minskade risker genom proaktiv hantering av artskydd och naturvärden',
       'Säkrare beslutsunderlag för ledning, styrelse och operativ planering',
@@ -204,11 +212,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['utbildningar', 'nyckelbiotoper', 'mkb-exploateringsunderlag'],
   },
   utbildningar: {
-    metaTitle: 'Utbildning i naturvård, artskydd och biologisk mångfald',
+    heading: 'Utbildningar i naturvård, artskydd och artkunskap',
+    metaTitle: 'Utbildning i naturvård & artskydd | Beverskog Consulting',
     metaDescription:
-      'Utbildningar och föreläsningar inom naturvård, artskydd, artkunskap och biologisk mångfald. Fältkurser och seminarier anpassade för skogliga verksamheter.',
+      'Utbildningar och föreläsningar i naturvård, artskydd och artkunskap. Beverskog Consulting erbjuder teori och fältmoment för skogliga verksamheter. Begär offert.',
     intro:
-      'Utbildningar och föreläsningar inom naturvård, artkunskap och biologisk mångfald – anpassade efter er verksamhet och genomförda i klassrum eller i fält.',
+      'Utbildning inom naturvård och artskydd stärker förmågan att känna igen naturvärden och planera praktisk naturhänsyn. Beverskog Consulting erbjuder föreläsningar och utbildningar om artkunskap, biologisk mångfald och skogliga naturvärden för planerare, entreprenörer, markägare och andra verksamheter. Teori kan kombineras med fältmoment där deltagarna diskuterar arter, livsmiljöer och hänsyn i konkreta skogsmiljöer. Innehåll och omfattning anpassas efter deltagarnas förkunskaper och mål. Beskriv målgrupp och önskade ämnen så tar vi fram ett förslag.',
     benefits: [
       'Minskade risker genom att fler i organisationen känner igen naturvärden i fält',
       'Säkrare beslutsunderlag när planerare och entreprenörer talar samma språk',
@@ -236,11 +245,12 @@ export const serviceExtras: Record<string, ServiceExtra> = {
     related: ['strategisk-radgivning', 'artinventeringar', 'nyckelbiotoper'],
   },
   'mkb-exploateringsunderlag': {
-    metaTitle: 'MKB & naturvärdesunderlag vid exploatering | Naturvårdskonsult',
+    heading: 'Naturmiljöunderlag till MKB och exploateringsprojekt',
+    metaTitle: 'MKB & naturmiljö vid exploatering | Beverskog Consulting',
     metaDescription:
-      'Ekologiskt underlag till MKB vid exploatering, infrastruktur och vindkraft. Naturvärdesinventering och artskyddsutredning som håller vid miljöprövning.',
+      'Naturmiljöunderlag till MKB och exploatering. Beverskog Consulting samlar naturvärdesinventering, fågelinventering och artskydd i ett tydligt beslutsunderlag.',
     intro:
-      'Ekologiskt underlag till miljökonsekvensbeskrivning och exploateringsprojekt – naturvärdesinventering och artskyddsutredning i ett sammanhållet beslutsunderlag.',
+      'Naturmiljöunderlag till miljökonsekvensbeskrivning (MKB) hjälper dig att bedöma hur ett exploateringsprojekt kan påverka naturvärden och skyddade arter. Beverskog Consulting tar fram ekologiska underlag för exempelvis kraftledningar, vägar och andra infrastrukturprojekt. Naturvärdesinventering, fågelinventering och artskyddsutredning kan behöva samordnas för att besvara projektets frågor. Tidig avgränsning gör det lättare att planera inventeringssäsong och identifiera behov av kompletteringar inför samråd eller miljöprövning. Skicka lokalisering, åtgärdsbeskrivning och befintliga rapporter för en första diskussion.',
     benefits: [
       'Minskade risker för överklaganden och kostsamma omtag i projektet',
       'Säkrare beslutsunderlag tidigt i plan- och tillståndsprocessen',

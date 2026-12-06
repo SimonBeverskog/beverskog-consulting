@@ -29,7 +29,7 @@ const pages = (): RoutePage[] => [
     route: `/tjanster/${slug}`,
     title: `${x.metaTitle}`,
     description: x.metaDescription,
-    heading: x.metaTitle.split("|")[0].trim(),
+    heading: x.heading,
     body: x.intro,
     extraHtml:
       (() => {

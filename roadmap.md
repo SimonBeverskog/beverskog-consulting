@@ -9,3 +9,4 @@
 - [x] Skriv tre kompletterande artiklar och länka dem från naturvårdssidan, även i statiskt HTML.
 - [x] Kontrollera nya artikelsidor, tjänstelänkar och sitemap.
 - [x] Förtydliga naturvårdssidans rubrik, sökbeskrivning och tjänsteinnehåll samt kontrollera tjänstelänkarna.
+- [x] Optimera alla åtta tjänstesidors rubriker, sökbeskrivningar och naturvårdsinnehåll samt verifiera sidor och relaterade länkar.

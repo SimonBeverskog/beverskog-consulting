@@ -2,3 +2,4 @@
 - Text shown on the home page (projects, FAQ, process steps) lives as plain data in src/data/ with no image or React imports; components add images — why: the prerender plugin imports the same data so static HTML never drifts from the visible page.
 - AI project guide runs in the project-advisor edge function via Lovable AI Gateway; service slugs are listed there and must match src/data/services.ts — why: key stays server-side and suggestions only link to real service pages.
 - The nature overview page and prerender plugin use the same article selection exported from the article data — why: visible links and crawler-readable links must stay aligned.
+- Service pages and prerendered HTML use the same heading, metadata and introduction from serviceExtras — why: visitors and crawlers receive the same service-specific content.

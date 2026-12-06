@@ -135,7 +135,7 @@ const ServicePage = () => {
               <Icon className="w-7 h-7 text-primary" />
             </div>
             <h1 className="font-heading text-3xl md:text-4xl font-bold text-foreground">
-              {service.title}
+              {extra?.heading ?? service.title}
             </h1>
           </div>
 
