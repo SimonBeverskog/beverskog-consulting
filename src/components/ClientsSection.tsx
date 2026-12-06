@@ -7,6 +7,7 @@ import clientLudvig from "@/assets/client-ludvig.png";
 import clientOsterfarneboTorv from "@/assets/client-osterfarnebo-torv.png";
 import clientSigma from "@/assets/client-sigma.png";
 import clientEon from "@/assets/client-eon.png";
+import clientNovar from "@/assets/client-novar.png";
 
 const clients = [
   { name: "Uppsala Akademiförvaltning", logo: clientUaf },
@@ -17,6 +18,7 @@ const clients = [
   { name: "Österfärnebo Torv", logo: clientOsterfarneboTorv },
   { name: "E.ON", logo: clientEon },
   { name: "Sigma Energy & Marine", logo: clientSigma },
+  { name: "Novar", logo: clientNovar },
 ];
 
 const ClientsSection = () => {
