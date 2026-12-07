@@ -10,3 +10,5 @@
 - [x] Kontrollera nya artikelsidor, tjänstelänkar och sitemap.
 - [x] Förtydliga naturvårdssidans rubrik, sökbeskrivning och tjänsteinnehåll samt kontrollera tjänstelänkarna.
 - [x] Optimera alla åtta tjänstesidors rubriker, sökbeskrivningar och naturvårdsinnehåll samt verifiera sidor och relaterade länkar.
+- [ ] Lägg till ett validerat offertformulär på naturvårdssidan med säker lagring av varje förfrågan.
+- [ ] Testa att en förfrågan sparas, visas korrekt för ägaren och att testposten kan tas bort.

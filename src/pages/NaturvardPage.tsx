@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageMeta from "@/components/PageMeta";
+import QuoteRequestSection from "@/components/QuoteRequestSection";
 import { naturvardPage as d } from "@/data/naturvardPage";
 import { naturvardArticles } from "@/data/articles";
 
@@ -30,6 +31,7 @@ const NaturvardPage = () => (
             </Link>
           ))}
         </div>
+        <QuoteRequestSection />
         <h2 className="font-heading text-2xl md:text-3xl font-bold text-foreground mb-4">Därför anlitar uppdragsgivare Beverskog Consulting</h2>
         <ul className="list-disc pl-6 space-y-2 text-muted-foreground mb-14">
           {d.why.map((w) => <li key={w}>{w}</li>)}
@@ -41,7 +43,7 @@ const NaturvardPage = () => (
           ))}
         </ul>
         <div className="flex flex-wrap gap-4">
-          <Link to="/#kontakt" className="inline-flex items-center rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground hover:bg-primary/90 transition-colors">Begär offert</Link>
+          <a href="#offertforfragan" className="inline-flex items-center rounded-md bg-primary px-6 py-3 font-medium text-primary-foreground hover:bg-primary/90 transition-colors">Begär offert</a>
           <a href="tel:+46708896588" className="inline-flex items-center rounded-md border border-border px-6 py-3 font-medium text-foreground hover:border-primary transition-colors">Ring 070-889 65 88</a>
         </div>
       </div>
